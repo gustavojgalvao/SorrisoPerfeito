@@ -1,0 +1,63 @@
+{
+    "name": "Clínica Sorriso Perfeito",
+    "short_name": "Sorriso Perfeito",
+    "description": "Dentista especializada em Implantodontia e Harmonização Orofacial. Transforme seu sorriso com a Dra. Ana Paula - 15 anos de experiência.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#0B66D4",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "/favicon/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/favicon/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/favicon/apple-touch-icon.png",
+            "sizes": "180x180",
+            "type": "image/png"
+        }
+    ],
+    "categories": [
+        "health",
+        "medical",
+        "dental"
+    ],
+    "lang": "pt-BR",
+    "dir": "ltr",
+    "scope": "/",
+    "shortcuts": [
+        {
+            "name": "Agendar Consulta",
+            "short_name": "Agendar",
+            "description": "Agende sua avaliação gratuita via WhatsApp",
+            "url": "https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20agendar%20minha%20avaliação%20gratuita.",
+            "icons": [
+                {
+                    "src": "/favicon/favicon-96x96.png",
+                    "sizes": "96x96"
+                }
+            ]
+        },
+        {
+            "name": "Ver Serviços",
+            "short_name": "Serviços",
+            "description": "Conheça nossos tratamentos",
+            "url": "/#servicos",
+            "icons": [
+                {
+                    "src": "/favicon/favicon-96x96.png",
+                    "sizes": "96x96"
+                }
+            ]
+        }
+    ]
+}
